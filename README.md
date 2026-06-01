@@ -6,7 +6,7 @@
 
 ## 📊 Dashboard Preview
 
-![UK Bank Customer Dashboard](Dashboard_Picture_.png)
+![UK Bank Customer Dashboard](Dashboard%20Picture%20.png)
 
 ---
 
